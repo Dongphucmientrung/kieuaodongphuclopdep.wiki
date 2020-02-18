@@ -1,4 +1,4 @@
-Có một kiểu áo đồng phục lớp đẹp là mong ước của rất nhiều tập thể. Ai cũng muốn tập thể mình thật đẹp và nổi bật giữa chốn đông người đúng không nào? Để giúp bạn có thêm những gợi ý để lựa chọn được một kiểu áo đẹp và ấn tượng, Đồng Phục Miền Trung gửi đến bạn danh sách [195+ kiểu áo đồng phục lớp đẹp](https://dongphucmientrung.vn/kieu-ao-dong-phuc-lop-dep.aspx) nhé 
+Có một kiểu áo đồng phục lớp đẹp là mong ước của rất nhiều tập thể. Ai cũng muốn tập thể mình thật đẹp và nổi bật giữa chốn đông người đúng không nào? Để giúp bạn có thêm những gợi ý để lựa chọn được một kiểu áo đẹp và ấn tượng, Đồng Phục Miền Trung gửi đến bạn danh sách [5+ kiểu áo đồng phục lớp đẹp](https://dongphucmientrung.vn/kieu-ao-dong-phuc-lop-dep.aspx) nhé
 
 **Kiểu Áo Đồng Phục Lớp Đẹp Cổ Bẻ**
 
